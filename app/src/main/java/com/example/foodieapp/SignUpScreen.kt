@@ -57,14 +57,14 @@ fun SignUpScreen(navController: NavController) {
         mutableStateOf(1)
     }
     var email by rememberSaveable {
-        mutableStateOf("Dosamarvis@gmail.com")
+        mutableStateOf("")
     }
 
     var password by rememberSaveable {
-        mutableStateOf("12345678")
+        mutableStateOf("")
     }
     var name by rememberSaveable {
-        mutableStateOf("Fatima")
+        mutableStateOf("")
     }
 
 

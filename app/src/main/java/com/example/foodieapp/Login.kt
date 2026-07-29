@@ -56,11 +56,11 @@ fun LoginScreen(navController: NavController) {
         mutableStateOf(0)
     }
     var email by rememberSaveable {
-        mutableStateOf("Dosamarvis@gmail.com")
+        mutableStateOf("")
     }
 
     var password by rememberSaveable {
-        mutableStateOf("12345678")
+        mutableStateOf("")
     }
 
     Column(

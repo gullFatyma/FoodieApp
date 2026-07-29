@@ -60,7 +60,8 @@ fun MyProfileScreen(navController: NavController) {
             Text(
                 text = "My profile",
                 fontSize = 28.sp,
-                fontWeight = FontWeight.Bold
+                fontWeight = FontWeight.Bold,
+                color = Color.Black
             )
 
             Spacer(modifier = Modifier.height(24.dp))
@@ -73,7 +74,8 @@ fun MyProfileScreen(navController: NavController) {
                 Text(
                     text = "Personal details",
                     fontSize = 16.sp,
-                    fontWeight = FontWeight.Bold
+                    fontWeight = FontWeight.Bold,
+                    color = Color.Black
                 )
                 Text(
                     text = "change",
@@ -108,20 +110,23 @@ fun MyProfileScreen(navController: NavController) {
 
                     Column {
                         Text(
-                            text = "Marvis Ighedosa",
+                            text = "Gull Fatima",
                             fontSize = 16.sp,
-                            fontWeight = FontWeight.Bold
+                            fontWeight = FontWeight.Bold,
+                            color = Color.Black
                         )
                         Text(
-                            text = "Dosamarvis@gmail.com",
+                            text = "gullaych14@gmai.com",
                             fontSize = 13.sp,
-                            color = Color.Gray
+                            color = Color.Gray,
+
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
-                            text = "+234 9011039271",
+                            text = "+92 3297423757",
                             fontSize = 13.sp,
-                            fontWeight = FontWeight.SemiBold
+                            fontWeight = FontWeight.SemiBold,
+                            color = Color.Black
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
@@ -149,7 +154,8 @@ fun MyProfileScreen(navController: NavController) {
                     .height(56.dp)
                     .padding(bottom = 16.dp),
                 shape = RoundedCornerShape(28.dp),
-                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFFF5722))
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFFF5722)),
+
             ) {
                 Text(
                     text = "Update",
@@ -168,9 +174,10 @@ fun ProfileListItem(title: String) {
         modifier = Modifier
             .fillMaxWidth()
             .padding(vertical = 6.dp)
-            .clickable { /* navigation yahan */ },
+            .clickable { },
         shape = RoundedCornerShape(12.dp),
-        colors = CardDefaults.cardColors(containerColor = Color(0xFFF7F7F7))
+        colors = CardDefaults.cardColors(containerColor = Color(0xFFF7F7F7)),
+
     ) {
         Row(
             modifier = Modifier
@@ -182,7 +189,8 @@ fun ProfileListItem(title: String) {
             Text(
                 text = title,
                 fontSize = 16.sp,
-                fontWeight = FontWeight.Bold
+                fontWeight = FontWeight.Bold,
+                color = Color.Black
             )
             Icon(
                 imageVector = Icons.Default.KeyboardArrowRight,
